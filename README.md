@@ -33,3 +33,13 @@ Lien direct : `https://raw.githubusercontent.com/ArkeaSDM/assets/main/data-hub/f
 | `syndication/icon.svg` | Source vectorielle |
 
 Lien direct : `https://raw.githubusercontent.com/ArkeaSDM/assets/main/syndication/favicon.png`
+
+## Covoiturage
+
+| Fichier | Usage |
+| --- | --- |
+| [`covoiturage/favicon.png`](covoiturage/favicon.png) | Favicon (64 px), utilisé par `doGet()` de l'application Covoiturage |
+| `covoiturage/favicon-32.png`, `icon-192.png`, `icon-512.png` | Autres tailles |
+| `covoiturage/icon.svg` | Source vectorielle |
+
+Lien direct : `https://raw.githubusercontent.com/ArkeaSDM/assets/main/covoiturage/favicon.png`
